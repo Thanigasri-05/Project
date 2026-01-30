@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-200: #bfdbfe;
+  --color-blue-300: #93c5fd;
+  --color-blue-400: #60a5fa;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-900: #1e3a8a;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;300;400;500;700;900&display=swap');
+
+body {
+  font-family: var(--font-outfit);
+  background: #f8fafc;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+@utility btn-primary {
+  @apply bg-blue-600 text-white px-8 py-3 rounded-xl font-bold transition-all cursor-pointer hover:bg-blue-700 shadow-md active:scale-95;
+}
+
+@utility btn-outline {
+  @apply border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-xl font-bold transition-all cursor-pointer hover:bg-blue-50 active:scale-95;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.heading-gradient {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
